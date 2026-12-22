@@ -2,7 +2,7 @@
 title: "Como Economizar na Compra de Carro clássico Sem Abrir Mão da Qualidade"
 description: "Como Economizar na Compra de Carro clássico Sem Abrir Mão da Qualidade"
 pubDate: "2026-12-22"
-heroImage: "/images/como-economizar-na-compra-de-carro-classico-sem-abrir-mao-da-qualidade.jpg"
+heroImage: "https://images.pexels.com/photos/5213529/pexels-photo-5213529.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "carros-clássicos"
   - "compra-carro"

@@ -2,7 +2,7 @@
 title: "Por Que Tanta Gente Troca de Carro clássico Depois de Poucos Meses?"
 description: "Por Que Tanta Gente Troca de Carro clássico Depois de Poucos Meses?"
 pubDate: "2026-12-22"
-heroImage: "/images/por-que-tanta-gente-troca-de-carro-classico-depois-de-poucos-meses.jpg"
+heroImage: "https://images.pexels.com/photos/31963420/pexels-photo-31963420.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "carro clássico"
   - "carros antigos"
