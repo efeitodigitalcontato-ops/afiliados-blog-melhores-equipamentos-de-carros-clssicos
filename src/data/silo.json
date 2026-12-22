@@ -1,0 +1,69 @@
+{
+  "categories": [
+    {
+      "name": "Aquisição e Negociação",
+      "slug": "aquisicao-e-negociacao",
+      "description": "Estratégias avançadas de compra, avaliação e técnicas para fechar o melhor negócio em carros clássicos.",
+      "subcategories": [
+        {
+          "name": "Orçamento e Custo-Benefício",
+          "slug": "orcamento-e-custo-beneficio",
+          "description": "Como adquirir veículos de época mantendo a saúde financeira sem comprometer o padrão de qualidade.",
+          "articles": [
+            {
+              "title": "Como Economizar na Compra de Carro clássico Sem Abrir Mão da Qualidade",
+              "slug": "como-economizar-na-compra-de-carro-classico-sem-abrir-mao-da-qualidade"
+            }
+          ]
+        },
+        {
+          "name": "Inspeção e Escolha Autônoma",
+          "slug": "inspecao-e-escolha-autonoma",
+          "description": "Métodos e dicas para avaliar um clássico por conta própria e evitar armadilhas de vendedores.",
+          "articles": [
+            {
+              "title": "O Segredo para Acertar na Escolha de Carro clássico Sem Depender de Vendedor",
+              "slug": "o-segredo-para-acertar-na-escolha-de-carro-classico-sem-depender-de-vendedor"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Manutenção e Equipamentos",
+      "slug": "manutencao-e-equipamentos",
+      "description": "Tudo sobre peças, acessórios e os melhores equipamentos para preservar e restaurar seu veículo clássico.",
+      "subcategories": [
+        {
+          "name": "Acessórios e Peças Essenciais",
+          "slug": "acessorios-e-pecas-essenciais",
+          "description": "Guia de escolha dos melhores equipamentos e componentes para garantir a originalidade e o bom funcionamento.",
+          "articles": [
+            {
+              "title": "Guia Completo sobre Melhores Equipamentos de Carros Clássicos: Como Escolher o Melhor para Você",
+              "slug": "guia-completo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Estilo de Vida e Mercado",
+      "slug": "estilo-de-vida-e-mercado",
+      "description": "Compreenda o comportamento do colecionador, tendências de mercado e a realidade de manter um carro clássico.",
+      "subcategories": [
+        {
+          "name": "Retenção e Erros Comuns",
+          "slug": "retencao-e-erros-comuns",
+          "description": "Análise dos motivos que levam proprietários a se despediarem de seus clássicos prematuramente.",
+          "articles": [
+            {
+              "title": "Por Que Tanta Gente Troca de Carro clássico Depois de Poucos Meses?",
+              "slug": "por-que-tanta-gente-troca-de-carro-classico-depois-de-poucos-meses"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
